@@ -337,6 +337,7 @@ MACRO tt_um_Onchip_Folded_Cascode_N_with_Bias
     END
   END VGND
   PIN VDPWR
+    USE POWER ;
     ANTENNAGATEAREA 92.399994 ;
     ANTENNADIFFAREA 123.816200 ;
     PORT
