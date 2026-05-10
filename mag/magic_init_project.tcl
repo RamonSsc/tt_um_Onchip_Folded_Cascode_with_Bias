@@ -21,10 +21,6 @@ set POWER_STRIPES {
     VGND  50um
     VDPWR 60um
     VGND  70um
-    VDPWR 80um
-    VGND  90um
-    VDPWR 100um
-    VGND  110um
 }
 # If you use the 3v3 template, uncomment the line below:
 #lappend POWER_STRIPES VAPWR 7um
