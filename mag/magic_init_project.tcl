@@ -59,4 +59,4 @@ gds write gds/${TOP_LEVEL_CELL}.gds
 file mkdir lef
 lef write ../lef/${TOP_LEVEL_CELL}.lef -hide -pinonly
 lef write lef/${TOP_LEVEL_CELL}.lef -hide -pinonly
-#lef write lef/tt_um_Onchip_Folded_Cascode_N_with_Bias.lef -hide -pinonly
+#lef write ../lef/tt_um_Onchip_Folded_Cascode_N_with_Bias.lef -pinonly
